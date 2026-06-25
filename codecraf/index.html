@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="uz" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeCraft — Kelajak Arxitekturasi</title>
+  <meta name="description" content="CodeCraft — Silikon vodiysi uslubidagi premium raqamli mahsulotlar laboratoriyasi. Biz maxsus veb-tizimlar, sun'iy intellekt dvigatellari, Telegram ekotizim platformalari va korporativ bulutli yechimlarni loyihalashtiramiz.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <div id="loader" class="loader-container">
+    <div class="loader-progress-bar"></div>
+    <div class="loader-content">
+      <div class="loader-logo-wrapper">
+        <img src="image.png" alt="Logo" class="loader-logo-img">
+      </div>
+      <div class="loader-text-wrap">
+        <span class="loader-text" id="loader-text"></span>
+        <span class="loader-cursor">_</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="image.png" alt="CodeCraft Logo" class="logo-img">
+        <span class="logo-text">CodeCraft</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <div class="nav-menu-inner">
+          <a href="#hero" class="nav-link active"><span class="nav-num-prefix">01.</span>Bosh Sahifa</a>
+          <a href="#solutions" class="nav-link"><span class="nav-num-prefix">02.</span>Ekotizim</a>
+          <a href="#why-us" class="nav-link"><span class="nav-num-prefix">03.</span>Arxitektura</a>
+          <a href="#process" class="nav-link"><span class="nav-num-prefix">04.</span>Siklimiz</a>
+          <a href="#portfolio" class="nav-link"><span class="nav-num-prefix">05.</span>Loyiha Tahlillari</a>
+          <a href="#team" class="nav-link"><span class="nav-num-prefix">06.</span>Muhandislar</a>
+          <a href="#faq" class="nav-link"><span class="nav-num-prefix">07.</span>FAQ</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Mavzuni o'zgartirish">
+          <i data-lucide="moon" class="icon-moon"></i>
+          <i data-lucide="sun" class="icon-sun"></i>
+        </button>
+        <a href="#contact" class="btn-premium-nav">
+          <span>Biz bilan bog'lanish</span>
+          <i data-lucide="arrow-right"></i>
+        </a>
+        <button class="burger-menu" id="burger-menu" aria-label="Menyuni ochish">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="hero" class="hero-section">
+      <div class="hero-interactive-grid"></div>
+      <div class="glow-orb"></div>
+
+      <div class="container hero-container">
+        <div class="hero-badge-wrap reveal-item">
+          <span class="pulse-dot"></span>
+          <span class="badge-text">TIZIMLAR LABORATORIYASI &bull; A SERIYAGA TAYYOR</span>
+        </div>
+
+        <h1 class="hero-title reveal-text">
+          <span class="title-row">KELAJAKNI</span>
+          <span class="title-row accent-row">KOD ORQALI</span>
+          <span class="title-row">YARATAMIZ</span>
+        </h1>
+
+        <p class="hero-desc reveal-item">
+          Biznesingizni global platformaga aylantiruvchi, $100M+ yuklamalarga moslashgan premium veb platformalar, sun'iy intellekt agentlari va ekotizim yechimlari.
+        </p>
+
+        <div class="hero-actions reveal-item">
+          <a href="#contact" class="btn-primary-lux">
+            <span class="btn-inner">Loyihani Boshlash <i data-lucide="sparkles"></i></span>
+          </a>
+          <a href="#portfolio" class="btn-secondary-lux">
+            <span>Portfolio Ko'rish</span>
+          </a>
+        </div>
+
+        <div class="hero-hud reveal-item">
+          <div class="hud-header">
+            <div class="hud-dots"><span class="red"></span><span class="yellow"></span><span class="green"></span></div>
+            <span class="hud-title">TIZIM HOLATI
+          </div>
+          <div class="hud-body">
+            <div class="hud-line"><span class="dim"
+            <div class="hud-line"><span class="dim"
+            <div class="hud-line"><span class="dim"
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-marquee">
+      <div class="marquee-sub-title">YARATGAN MAHSULOTLARIMIZGA ISHONUVCHI HAMKORLARIMIZ</div>
+      <div class="marquee-slider-wrap">
+        <div class="marquee-track-infinite">
+
+          <div class="marquee-brand"><i data-lucide="wallet"></i><span>Payme</span></div>
+          <div class="marquee-brand"><i data-lucide="credit-card"></i><span>Click</span></div>
+          <div class="marquee-brand"><i data-lucide="shopping-bag"></i><span>Uzum Market</span></div>
+          <div class="marquee-brand"><i data-lucide="landmark"></i><span>Anorbank</span></div>
+          <div class="marquee-brand"><i data-lucide="shopping-cart"></i><span>Korzinka</span></div>
+          <div class="marquee-brand"><i data-lucide="car"></i><span>Yandex Go UZ</span></div>
+          <div class="marquee-brand"><i data-lucide="banknote"></i><span>Kapitalbank</span></div>
+
+          <div class="marquee-brand"><i data-lucide="wallet"></i><span>Payme</span></div>
+          <div class="marquee-brand"><i data-lucide="credit-card"></i><span>Click</span></div>
+          <div class="marquee-brand"><i data-lucide="shopping-bag"></i><span>Uzum Market</span></div>
+          <div class="marquee-brand"><i data-lucide="landmark"></i><span>Anorbank</span></div>
+          <div class="marquee-brand"><i data-lucide="shopping-cart"></i><span>Korzinka</span></div>
+          <div class="marquee-brand"><i data-lucide="car"></i><span>Yandex Go UZ</span></div>
+          <div class="marquee-brand"><i data-lucide="banknote"></i><span>Kapitalbank</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="realtime-stats">
+      <div class="container stats-inner-grid">
+        <div class="stat-lux-card" data-counter="120">
+          <span class="card-num-prefix">01/</span>
+          <div class="stat-lux-number"><span class="lux-counter">0</span>+</div>
+          <div class="stat-lux-meta">Tugallangan Loyihalar</div>
+        </div>
+        <div class="stat-lux-card" data-counter="98">
+          <span class="card-num-prefix">02/</span>
+          <div class="stat-lux-number"><span class="lux-counter">0</span>%</div>
+          <div class="stat-lux-meta">Mamnun Mijozlar ko'rsatkichi</div>
+        </div>
+        <div class="stat-lux-card" data-counter="15">
+          <span class="card-num-prefix">03/</span>
+          <div class="stat-lux-number"><span class="lux-counter">0</span>+</div>
+          <div class="stat-lux-meta">Xalqaro darajadagi muhandislar</div>
+        </div>
+        <div class="stat-lux-card" data-counter="10">
+          <span class="card-num-prefix">04/</span>
+          <div class="stat-lux-number"><span class="lux-counter">0</span>M+</div>
+          <div class="stat-lux-meta">Bir kunlik API so'rovlari yuklamasi</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions" class="solutions-section">
+      <div class="container">
+        <div class="grid-header-wrap">
+          <div class="header-indicator">XIZMATLAR MATRITSASI</div>
+          <h2 class="lux-section-title">Muhandislik va arxitektura imkoniyatlarimiz</h2>
+        </div>
+
+        <div class="bento-grid">
+
+          <div class="bento-box box-large">
+            <div class="bento-glow"></div>
+            <div class="bento-content">
+              <div class="bento-meta-tag"><i data-lucide="layout-grid"></i> Core Engine</div>
+              <h3 class="bento-heading">Veb-saytlar va murakkab SaaS tizimlar</h3>
+              <p class="bento-text">Linear va Stripe kabi silliq ishlaydigan interfeyslar, tezkor dynamic routing tizimlari, Next.js yordamida serverda yig'iladigan yuklama arxitekturasi va har qanday murakkablikdagi boshqaruv panellari.</p>
+              <div class="tech-inline-tags">
+                <span>Next.js</span>
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Vercel Edge</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-box box-medium">
+            <div class="bento-glow"></div>
+            <div class="bento-content">
+              <div class="bento-meta-tag"><i data-lucide="toy-brick"></i> Ecosystem</div>
+              <h3 class="bento-heading">Telegram WebApp va Mini App ilovalari</h3>
+              <p class="bento-text">Telegram tarmog'idan chiqmagan holda buyurtma berish, do'kon ochish va to'lov tizimlarini integratsiya qilish imkonini beruvchi Mini App yechimlari.</p>
+              <div class="tech-inline-tags">
+                <span>Telegram API</span>
+                <span>Node.js</span>
+                <span>WebApps SDK</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-box box-medium">
+            <div class="bento-glow"></div>
+            <div class="bento-content">
+              <div class="bento-meta-tag"><i data-lucide="cpu"></i> Cognitive Systems</div>
+              <h3 class="bento-heading">Sun'iy intellekt integratsiyasi (AI)</h3>
+              <p class="bento-text">Biznesingizda odamlar har kuni takroriy bajaradigan ishlarni avtomatlashtirish uchun OpenAI va Anthropic API asosida ishlovchi aqlli agentlarni sozlab beramiz.</p>
+              <div class="tech-inline-tags">
+                <span>AI Agents</span>
+                <span>LangChain</span>
+                <span>OpenAI API</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-box box-wide">
+            <div class="bento-glow"></div>
+            <div class="bento-content-horizontal">
+              <div class="horizontal-text-block">
+                <div class="bento-meta-tag"><i data-lucide="shield-check"></i> High Scalability</div>
+                <h3 class="bento-heading">CRM tizimlari va xavfsiz server infratuzilmasi</h3>
+                <p class="bento-text">Kompaniya ichki ishlarini boshqarish uchun moslashtiriladigan CRM tizimlari va AWS/Docker asosida 100,000 dan ortiq foydalanuvchilar oqimini qiynalmay ko'tara oladigan bulutli serverlarni quramiz.</p>
+              </div>
+              <div class="horizontal-tech-block">
+                <div class="tech-pill"><i data-lucide="cloud"></i> AWS</div>
+                <div class="tech-pill"><i data-lucide="server"></i> Redis</div>
+                <div class="tech-pill"><i data-lucide="shield"></i> Docker</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="why-us-luxury">
+      <div class="container">
+        <div class="why-split-wrapper">
+          <div class="why-sticky-left">
+            <div class="header-indicator">MANIFESTIMIZ</div>
+            <h2 class="lux-section-title">Nima uchun eng yetakchi startaplar CodeCraft-ni tanlaydi?</h2>
+            <p class="why-left-text">Biz shunchaki kod yozmaymiz. Biz $100M+ qiymatga ega bo'lgan texnologik startaplar va kompaniyalar foydalanadigan premium arxitekturani quramiz.</p>
+          </div>
+
+          <div class="why-list-right">
+            <div class="why-list-card">
+              <div class="why-card-icon"><i data-lucide="zap"></i></div>
+              <h3>Tezlik va Edge tarmoqlari</h3>
+              <p>Har bir loyihamiz Vercel Edge tarmog'ida butun dunyo bo'ylab 15ms yuklanish tezligini berish uchun optimallashtiriladi.</p>
+            </div>
+            <div class="why-list-card">
+              <div class="why-card-icon"><i data-lucide="award"></i></div>
+              <h3>Murosasiz UI/UX dizayn</h3>
+              <p>Apple darajasidagi tozalik, micro-interactionlar va foydalanuvchi bilan hissiy aloqa qiladigan silliq interaktiv animatsiyalar.</p>
+            </div>
+            <div class="why-list-card">
+              <div class="why-card-icon"><i data-lucide="shield-alert"></i></div>
+              <h3>Kiberxavfsizlik va barqarorlik</h3>
+              <p>Muntazam penetratsion testlar, ma'lumotlarni shifrlash protokollari va avtomatik scaling yechimlari bilan xotirjamlik.</p>
+            </div>
+            <div class="why-list-card">
+              <div class="why-card-icon"><i data-lucide="sparkle"></i></div>
+              <h3>Muntazam innovatsiya va AI ko'makchilar</h3>
+              <p>Biznesingiz har kuni qo'lda bajaradigan 60% ishlarni avtomatik tarzda bajaruvchi aqlli neyrotizimlar integratsiyasi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="process-lux">
+      <div class="container">
+        <div class="grid-header-wrap text-center">
+          <div class="header-indicator">ISHCHI JARAYON DVIGATELI</div>
+          <h2 class="lux-section-title text-center">Raqamli mahsulot yaratish siklimiz</h2>
+        </div>
+
+        <div class="process-interactive-flow">
+          <div class="flow-step">
+            <div class="step-header">
+              <span class="step-num">01</span>
+              <span class="step-name">TAHLIL</span>
+            </div>
+            <div class="step-desc">Biznes muammolari, maqsadli auditoriya va kelajakdagi yuklamalarni 360&deg; o'rganamiz.</div>
+          </div>
+          <div class="flow-step">
+            <div class="step-header">
+              <span class="step-num">02</span>
+              <span class="step-name">STRATEGIYA</span>
+            </div>
+            <div class="step-desc">Tizim arxitekturasi, ma'lumotlar bazasi relyatsiyasi va optimal texnologik stack tanlanadi.</div>
+          </div>
+          <div class="flow-step">
+            <div class="step-header">
+              <span class="step-num">03</span>
+              <span class="step-name">DIZAYN</span>
+            </div>
+            <div class="step-desc">Interaktiv simli modellar, prototiplar va Figma orqali premium Apple-style UI/UX dizayn chiziladi.</div>
+          </div>
+          <div class="flow-step">
+            <div class="step-header">
+              <span class="step-num">04</span>
+              <span class="step-name">KODLASH</span>
+            </div>
+            <div class="step-desc">Frontend va Backend qismlari clean code va clean architecture prinsiplari asosida yoziladi.</div>
+          </div>
+          <div class="flow-step">
+            <div class="step-header">
+              <span class="step-num">05</span>
+              <span class="step-name">TESTING</span>
+            </div>
+            <div class="step-desc">QA muhandislari tomonidan yuklama testlari, stress testlari va unit testlar amalga oshiriladi.</div>
+          </div>
+          <div class="flow-step">
+            <div class="step-header">
+              <span class="step-num">06</span>
+              <span class="step-name">LAUNCH</span>
+            </div>
+            <div class="step-desc">Docker konteynerlar yordamida loyiha AWS yoki boshqa bulutli platformalarga silliq joylanadi.</div>
+          </div>
+          <div class="flow-step">
+            <div class="step-header">
+              <span class="step-num">07</span>
+              <span class="step-name">QO'LLAB-QUVVATLASH</span>
+            </div>
+            <div class="step-desc">Tizimning barqaror ishlashi 24/7 monitoring qilinib, yangi funksiyalar bosqichma-bosqich integratsiya qilinadi.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-lux">
+      <div class="container">
+        <div class="grid-header-wrap">
+          <div class="header-indicator">LOYIHA TAHLILLARI</div>
+          <h2 class="lux-section-title">Yaratgan premium raqamli mahsulotlarimiz</h2>
+        </div>
+
+        <div class="asymmetric-portfolio-grid">
+
+          <div class="portfolio-lux-card large-card">
+            <div class="portfolio-lux-img-box">
+              <div class="portfolio-lux-gradient finance-grad"></div>
+              <div class="card-overlay-details">
+                <span class="case-meta">FINTECH / BLOCKCHAIN</span>
+                <h3>Global Fintech Dashboard</h3>
+                <p>Maksimal xavfsizlikka va 340% foydalanuvchilar o'sishiga ega bo'lgan dashboard boshqaruv paneli.</p>
+                <div class="case-bottom-row">
+                  <span class="case-metric">+340% active users</span>
+                  <i data-lucide="arrow-up-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-lux-card short-card">
+            <div class="portfolio-lux-img-box">
+              <div class="portfolio-lux-gradient ai-grad"></div>
+              <div class="card-overlay-details">
+                <span class="case-meta">SUN'IY INTELLEKT</span>
+                <h3>Integrated AI CRM Systems</h3>
+                <p>Operatsiyalarni optimallashtirish va xodimlarning qo'lda bajaradigan ishlarini 60% ga kamaytirish yechimi.</p>
+                <div class="case-bottom-row">
+                  <span class="case-metric">-60% manual labor</span>
+                  <i data-lucide="arrow-up-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-lux-card short-card-offset">
+            <div class="portfolio-lux-img-box">
+              <div class="portfolio-lux-gradient saas-grad"></div>
+              <div class="card-overlay-details">
+                <span class="case-meta">ECOSYSTEMS</span>
+                <h3>E-Commerce Marketplace</h3>
+                <p>50,000 dan ortiq foydalanuvchilarga xizmat ko'rsatadigan barcha platformalarga moslashuvchan marketplace.</p>
+                <div class="case-bottom-row">
+                  <span class="case-metric">50k+ consumers</span>
+                  <i data-lucide="arrow-up-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-lux-card large-card">
+            <div class="portfolio-lux-img-box">
+              <div class="portfolio-lux-gradient tg-grad"></div>
+              <div class="card-overlay-details">
+                <span class="case-meta">TELEGRAM ECOSYSTEM</span>
+                <h3>Telegram Mini App Platform</h3>
+                <p>100,000 dan ortiq interaksiyalarni va tezkor to'lovlarni to'liq Telegram ichida bajaradigan Mini App.</p>
+                <div class="case-bottom-row">
+                  <span class="case-metric">100k+ interactions</span>
+                  <i data-lucide="arrow-up-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="global-presence">
+      <div class="container">
+        <div class="map-grid-container">
+          <div class="map-left-info">
+            <div class="header-indicator">GLOBAL FAOLIYAT</div>
+            <h2 class="lux-section-title">Butun dunyo bo'ylab global infratuzilma ulanishlari</h2>
+            <p class="map-text">AQSH, Germaniya, BAA, Turkiya, Qozog'iston va O'zbekiston kabi davlatlarda yirik va o'rta loyihalarimiz muvaffaqiyatli ishga tushirilgan.</p>
+            <div class="countries-tags-row">
+              <span>O'zbekiston</span>
+              <span>Qozog'iston</span>
+              <span>Turkiya</span>
+              <span>BAA</span>
+              <span>Germaniya</span>
+              <span>AQSH</span>
+            </div>
+          </div>
+          <div class="map-right-canvas">
+            <canvas id="world-map"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-lux">
+      <div class="container">
+        <div class="grid-header-wrap">
+          <div class="header-indicator">MIJOZLAR FIKRI</div>
+          <h2 class="lux-section-title">Biz bilan hamkorlik qilgan yetakchilar fikrlari</h2>
+        </div>
+
+        <div class="testimonials-slider-container" id="testimonials-slider-container">
+          <div class="testimonials-lux-track" id="testimonials-lux-track">
+
+            <div class="testimonial-lux-card">
+              <div class="rating-row"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+              <p class="review-text">"CodeCraft bilan ishlash bizning fintech tizimimiz rivojini bir necha yilga tezlashtirdi. Haqiqiy premium va professional muhandislar jamoasi."</p>
+              <div class="review-author">
+                <div class="author-avatar-lux"><i data-lucide="user-2"></i></div>
+                <div>
+                  <h4>Jahongir Toirov</h4>
+                  <span>CEO, TechCorp</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-lux-card">
+              <div class="rating-row"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+              <p class="review-text">"Telegram Mini App mahsulotimiz o'ta qisqa vaqt ichida Vercel-style silliqlikda tayyorlab berildi. 100k dan ortiq foydalanuvchilarimiz hayratda."</p>
+              <div class="review-author">
+                <div class="author-avatar-lux"><i data-lucide="user-2"></i></div>
+                <div>
+                  <h4>Madina Asilova</h4>
+                  <span>Product Owner, BioPulse</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-lux-card">
+              <div class="rating-row"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+              <p class="review-text">"Ular bizga faqat mahsulot emas, balki kengayuvchi yuqori sifatli backend infratuzilmasini va toza arxitekturani taqdim etishdi."</p>
+              <div class="review-author">
+                <div class="author-avatar-lux"><i data-lucide="user-2"></i></div>
+                <div>
+                  <h4>Alex Becker</h4>
+                  <span>VP of Engineering, FinFlow</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-navigation-row">
+            <button class="nav-arrow-btn prev-btn" id="prev-review"><i data-lucide="chevron-left"></i></button>
+            <div class="slider-progress"><span class="slider-progress-bar" id="slider-progress-bar"></span></div>
+            <button class="nav-arrow-btn next-btn" id="next-review"><i data-lucide="chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="team-lux-section">
+      <div class="container">
+        <div class="grid-header-wrap">
+          <div class="header-indicator">MIYALAR</div>
+          <h2 class="lux-section-title">Loyiha ortidagi yuksak muhandislar</h2>
+        </div>
+
+        <div class="team-lux-grid">
+
+          <div class="team-lux-card">
+            <div class="member-avatar-box"><i data-lucide="binary"></i></div>
+            <div class="member-info">
+              <h3>Firdavs Abdukarimov</h3>
+              <span class="member-title">CEO / Systems Architect</span>
+              <p class="member-bio">Enterprise cloud arxitekturasi va startup MVP-lar boshqaruvida 10 yillik xalqaro tajriba.</p>
+              <div class="member-socials-row">
+                <a href="#"><i data-lucide="linkedin"></i></a>
+                <a href="#"><i data-lucide="github"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-lux-card">
+            <div class="member-avatar-box"><i data-lucide="terminal"></i></div>
+            <div class="member-info">
+              <h3>Sardor Alimov</h3>
+              <span class="member-title">Backend Lead Engineer</span>
+              <p class="member-bio">Laravel, Node.js va Docker orqali millionlab parallel so'rovlarni boshqaruvchi backend guruhi yetakchisi.</p>
+              <div class="member-socials-row">
+                <a href="#"><i data-lucide="github"></i></a>
+                <a href="#"><i data-lucide="linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-lux-card">
+            <div class="member-avatar-box"><i data-lucide="palette"></i></div>
+            <div class="member-info">
+              <h3>Zilola Karimova</h3>
+              <span class="member-title">UI/UX Design Director</span>
+              <p class="member-bio">Apple va Linear darajasidagi vizual uslublar, micro-interactionlar dizayneri.</p>
+              <div class="member-socials-row">
+                <a href="#"><i data-lucide="linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-lux-section">
+      <div class="container faq-lux-layout">
+        <div class="faq-left-block">
+          <div class="header-indicator">SAVOLLAR</div>
+          <h2 class="lux-section-title">Sizni qiziqtirgan barcha savollarga javoblar</h2>
+          <p class="faq-info-desc">Loyihangiz xususiyatlari, hisob-kitoblar yoki texnik xizmatlarimiz haqida batafsil ma'lumot.</p>
+        </div>
+
+        <div class="faq-accordion-lux">
+
+          <div class="faq-lux-item">
+            <button class="faq-lux-trigger">
+              <span>Narxlar va smeta qanday belgilanadi?</span>
+              <i data-lucide="chevron-down" class="faq-lux-arrow"></i>
+            </button>
+            <div class="faq-lux-answer">
+              <p>Loyiha narxi talab qilingan API yuklamasi, sahifalar soni va sun'iy intellekt agentlarining murakkabligidan kelib chiqib belgilangan tartibda individual ravishda hisoblanadi.</p>
+            </div>
+          </div>
+
+          <div class="faq-lux-item">
+            <button class="faq-lux-trigger">
+              <span>Mahsulotni yaratish va ishga tushirish muddatlari qanday?</span>
+              <i data-lucide="chevron-down" class="faq-lux-arrow"></i>
+            </button>
+            <div class="faq-lux-answer">
+              <p>Odatda MVP platformalar va Telegram Mini App versiyalari 3-6 hafta orasida to'liq ishga tushiriladi. Korporativ yechimlar 2-3 oy vaqt oladi.</p>
+            </div>
+          </div>
+
+          <div class="faq-lux-item">
+            <button class="faq-lux-trigger">
+              <span>Loyiha yakunlangach kafolat beriladimi?</span>
+              <i data-lucide="chevron-down" class="faq-lux-arrow"></i>
+            </button>
+            <div class="faq-lux-answer">
+              <p>Ha, biz barcha loyihalarimizning barqaror va xatosiz ishlashiga 6 oylik to'liq bepul texnik kafolat va SLA shartnomasi asosida 24/7 texnik yordam beramiz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-lux-banner">
+      <div class="container">
+        <div class="cta-lux-wrapper">
+          <div class="cta-lux-glow"></div>
+          <h2 class="cta-lux-title">G'OYANGIZNI MAHSULOTGA AYLANTIRING</h2>
+          <p class="cta-lux-desc">Biz bilan hamkorlik qiling va $10M+ startaplar foydalanadigan premium texnologiyalar darajasida raqamli mahsulotingizni ishga tushiring.</p>
+          <a href="#contact" class="btn-cta-lux">Loyihani Boshlash <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-lux-section">
+      <div class="container contact-lux-grid">
+        <div class="contact-left">
+          <div class="header-indicator">BOG'LANISH</div>
+          <h2 class="lux-section-title">Yangi kelajakni birgalikda yarataylik</h2>
+          <p class="contact-desc-text">Biz bilan bog'laning, savollaringizni qoldiring va 2 soat ichida mutaxassislarimizdan batafsil javob oling.</p>
+
+          <div class="contact-channels">
+            <div class="channel-card">
+              <i data-lucide="mail"></i>
+              <div>
+                <span>Email address</span>
+                <a href="mailto:hello@codecraft.uz">hello@codecraft.uz</a>
+              </div>
+            </div>
+            <div class="channel-card">
+              <i data-lucide="phone"></i>
+              <div>
+                <span>Phone call</span>
+                <a href="tel:+998901234567">+998 90 123 45 67</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form id="contact-form" class="lux-form">
+            <div class="form-row-two">
+              <div class="form-group-lux">
+                <label>Ismingiz</label>
+                <input type="text" placeholder="Masalan: Sardor" required>
+              </div>
+              <div class="form-group-lux">
+                <label>Kompaniya nomi</label>
+                <input type="text" placeholder="Masalan: TechCorp">
+              </div>
+            </div>
+            <div class="form-group-lux">
+              <label>Telefon raqamingiz</label>
+              <input type="tel" placeholder="Masalan: +998 90 123 45 67" required>
+            </div>
+            <div class="form-group-lux">
+              <label>Sizni qaysi yo'nalish qiziqtirmoqda?</label>
+              <select required>
+                <option value="" disabled selected>Yo'nalishni tanlang</option>
+                <option value="saas">SaaS Platforma / Veb sayt</option>
+                <option value="tg">Telegram Mini App / Bot ekotizimi</option>
+                <option value="ai">AI agentlari & Sun'iy Intellekt</option>
+                <option value="custom">Maxsus yechimlar</option>
+              </select>
+            </div>
+            <div class="form-group-lux">
+              <label>Loyiha haqida batafsil</label>
+              <textarea rows="4" placeholder="Loyihaning asosiy maqsadi, funksionali va yuklamalari..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit-lux">
+              <span>Yuborish</span>
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-lux">
+    <div class="container footer-lux-top">
+      <div class="footer-brand-col">
+        <a href="#" class="footer-logo">
+          <img src="image.png" alt="Logo" class="footer-logo-img">
+          <span>CodeCraft</span>
+        </a>
+        <p class="footer-brand-desc">Kelajak mahsulotlarini yaratamiz. Yuqori yuklamalarga moslangan, xavfsiz va premium dasturiy yechimlar laboratoriyasi.</p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>PLATFORMA</h4>
+        <a href="#solutions">Xizmatlar Matrixi</a>
+        <a href="#why-us">Bizning Arxitektura</a>
+        <a href="#process">Ishlash siklimiz</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>KOMPANIYA</h4>
+        <a href="#portfolio">Loyiha tahlillari</a>
+        <a href="#team">Muhandislarimiz</a>
+        <a href="#faq">Ko'p so'raladiganlar</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>ALOQA</h4>
+        <a href="mailto:hello@codecraft.uz">hello@codecraft.uz</a>
+        <a href="tel:+998901234567">+998 90 123 45 67</a>
+        <div class="footer-social-row">
+          <a href="#" aria-label="Telegram"><i data-lucide="send"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-lux-bottom">
+      <p>&copy; 2026 CodeCraft. All rights reserved. Engineered with ultimate precision.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
